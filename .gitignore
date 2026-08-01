@@ -1,0 +1,12 @@
+# Ignore local test server lists
+test_servers.txt
+
+# Ignore any local temporary log files if created manually
+*.log
+/tmp/
+
+# Ignore system configuration and OS-specific files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

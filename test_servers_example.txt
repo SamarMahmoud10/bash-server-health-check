@@ -1,0 +1,21 @@
+# ====================================================================
+# Public DNS & Enterprise Infrastructure Examples
+# ====================================================================
+# Primary and Secondary Core Infrastructure Nodes
+9.9.9.9
+149.112.112.112
+8.8.8.8
+8.8.4.4
+
+# ====================================================================
+# Cloud Application Load Balancers (Example Architecture)
+# ====================================================================
+app-lb-eu-west.cloud.internal
+app-lb-us-east.cloud.internal
+
+# ====================================================================
+# Staging & Sandbox Public IP Examples
+# ====================================================================
+# Temporary environment endpoints
+198.51.100.42
+203.0.113.88
